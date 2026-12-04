@@ -60,6 +60,7 @@ services:
       - /data/biggr-bigg-models/:/models
       - ./:/server
       - /projects/biggr/cobradb/:/cobradb
+  
   biggr-db:
     container_name: biggr-postgres
     image: postgres:17.6
