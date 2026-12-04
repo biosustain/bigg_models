@@ -21,7 +21,6 @@ setup(
             "static/css/*",
             "static/js/*",
             "templates/*",
-            "db_management/*",
         ]
     },
     license="Apache-2.0",
