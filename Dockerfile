@@ -34,7 +34,6 @@ RUN npm install bootstrap@5.3.7
 
 COPY biggr_models/ /app/biggr_models/
 COPY bin/ /app/bin/
-COPY scripts/ /app/scripts/
 COPY pytest.ini /app/
 COPY setup.cfg /app/
 COPY setup.py /app/
