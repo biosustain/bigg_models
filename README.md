@@ -3,6 +3,11 @@ bigg_models
 
 
 [BiGG](https://bigg.bio) is a website for browsing normalized, gold-standard genome-scale models and the corresponding metabolite and reaction namespace.
+
+If you use BiGG, please cite:
+
+Ardalani O, Pieters PA, Wu X, Zielinski DC, Ozdemir E, Dräger A, Nielsen LK, Palsson BO, and Phaneuf PV. (2026). BiGG 2026: an interoperable repository of genome-scale metabolic models with reconciled identifiers, explicit metabolite charge states, taxonomic collections, and integrated quality control and visualization. Nucl Acids Res. gkag1224. doi:[10.1093/nar/gkag1224](https://doi.org/10.1093/nar/gkag1224).
+
 BiGG is based on [legacy BiGG](http://bigg.ucsd.edu), described in the following publication:
 
 King ZA, Lu JS, Dräger A, Miller PC, Federowicz S, Lerman JA, Ebrahim A, Palsson BO, and Lewis NE. (2015). BiGG Models: A platform for integrating, standardizing, and sharing genome-scale models. Nucl Acids Res. doi:[10.1093/nar/gkv1049](https://doi.org/10.1093/nar/gkv1049).
